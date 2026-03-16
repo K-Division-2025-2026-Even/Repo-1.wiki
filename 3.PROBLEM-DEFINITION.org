@@ -1,0 +1,25 @@
+# problem definition
+"A local floral vendor hand-strung traditional garlands for daily temple offerings and events. Due to a surge in seasonal demand and the need for consistent threading quality, the owner now seeks to transition from manual labor to an automated garland-making machine."
+** Question and answers
+ table 1 question and answer
+| What is the total cost of material?                              | under Rs 5000                               | Constraint |
+|------------------------------------------------------------------|---------------------------------------------|------------|
+| What is the warranty period?                                     | 1 year                                      | Constraint |
+| Which flower will be mainly use?                                 | small size artificial flower                | Constraint |
+| Should the machine be portable or fixed in one place?            | portable                                    | objective  |
+| How many flower per minute should the machine handle?            | approx 20-30 flowers per min                | Constraint |
+| Does it damage the delicate flower?                              | it can handle flowers gently                | objective  |
+| Is the machine noisy?                                            | very little noise                           | objective  |
+| What is the total weight?                                        | under 3.5kg                                 | Constraint |
+| Is it safe to operate?                                           | yes                                         | objective  |
+| How does the machine knot?                                       | simple needle and thread stitching          | Function   |
+| Can it operate for long hour?                                    | yes                                         | Objective  |
+| Is there emergency stop button?                                  | yes                                         | Function   |
+| What is the average garland length?                              | 1 meter                                     | Constraint |
+|                                                                  |                                             |            |
+| How are flower fed to the machine?                               | manually                                    | Function   |
+| What type of frame material is used?                             | Plastic                                     | Constraint |
+| does the machine run on battery?                                 | it can run on both battery and with adapter | Function   |
+| Do you want single line or multiple line garland making machine? | Single line                                 | Objective  |
+| Do you want manual semi automatic or fully automatic?            | Semi automatic                              | Objective  |
+| Do you speed control for the machine?                            | No                                          | Function   |
