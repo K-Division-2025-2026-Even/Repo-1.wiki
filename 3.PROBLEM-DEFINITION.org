@@ -1,9 +1,11 @@
-# problem definition
+* NEED STATEMENT
 "A local floral vendor hand-strung traditional garlands for daily temple offerings and events. Due to a surge in seasonal demand and the need for consistent threading quality, the owner now seeks to transition from manual labor to an automated garland-making machine."
-**1.1 Question and answers
- table 1 question and answer
+
+** 1.1 Question and answers
+ table 1: question and answer
+| Questions| answers| Objective/Function/Constraint|
 | What is the warranty period?                                     | 1 year                                      | Constraint |
-| Which flower will be mainly use?                                 | small size artificial flower                | Constraint |
+| Which flower will be mainly use?                                 | small size artificial flower                | objective  |
 | Should the machine be portable or fixed in one place?            | portable                                    | objective  |
 | How many flower per minute should the machine handle?            | approx 20-30 flowers per min                | Constraint |
 | Does it damage the delicate flower?                              | it can handle flowers gently                | objective  |
@@ -16,10 +18,44 @@
 | What is the average garland length?                              | 1 meter                                     | Constraint |
 | What is the total cost of material?                              | under Rs 5000                               | Constraint |
 | How are flower fed to the machine?                               | manually                                    | Function   |
-| What type of frame material is used?                             | Plastic                                     | Constraint |
+| What type of frame material is used?                             | Plastic                                     | objective  |
 | does the machine run on battery?                                 | it can run on both battery and with adapter | Function   |
 | Do you want single line or multiple line garland making machine? | Single line                                 | Objective  |
 | Do you want manual semi automatic or fully automatic?            | Semi automatic                              | Objective  |
 | Do you speed control for the machine?                            | No                                          | Function   |
 
 * 1.2 Identifying Client's Objectives
+|SI.no| objectives|
+| 1 | the machine should be portable       |
+| 2 | it should handle flowers gently      |
+| 3 | it should be less noisy              |
+| 4 | safe to operate                      |
+| 5 | it should operate for long hours     |
+| 6 | it should make a single line garland |
+| 7 | it should be semi-automatic          |
+** problem definition version1.1:-
+Design a portable, lightweight, safe, and low-noise garland making machine that can handle delicate flowers gently, operate for long hours, and produce neat and uniform garlands
+* 1.3 Identify constraints
+|SI.no| constraints |
+| 1 | it should be under 5000                      |
+| 2 | warranty period should be 1 year             |
+| 3 | the machine should handle approx 20-30       |
+| 4 | the machine should be under 4-3.5kg          |
+| 5 | the average garland length should be 1 meter |
+** problem definition version 1.2:-
+Design a portable, lightweight, safe, and low-noise garland making machine that can handle delicate flowers gently, operate for long hours, and produce neat and uniform garlands. The design must satisfy certain things such as a total material cost under ₹5000, a warranty period of 1 year, machine weight around 3 kg, capacity of about 20–30 flowers per minute, an average garland length of about 1 meter, suitability mainly for small-sized flowers, and needle replacement after 10–15 hours of use. 
+* 1.4 Establish Functions
+|SI.no| function |
+| 1 |  Flower sensing/ detection |
+| 1 |   Flower feeding/ supply   |
+| 3 |      Flower alignment      |
+| 4 |        Thread supply       |
+| 5 |  Needle/piercing mechanism |
+| 6 |    Threading/ stitching    |
+| 7 |        Drive system        |
+** problem definition version 1.3:-
+Design a portable, lightweight, safe, and low-noise garland making machine that can handle delicate flowers gently, operate for long hours, and produce neat and uniform garlands. The design must satisfy certain things such as a total material cost under ₹5000, a warranty period of 1 year, machine weight around 3 kg, capacity of about 20–30 flowers per minute, an average garland length of about 1 meter, suitability mainly for small-sized flowers, and needle replacement after 10–15 hours of use. To achieve this, the machine should perform functions such as handling flowers, stitching or knotting them using a needle and thread mechanism, and providing an emergency stop function to ensure safe operation.			
+			
+			
+			
+			
