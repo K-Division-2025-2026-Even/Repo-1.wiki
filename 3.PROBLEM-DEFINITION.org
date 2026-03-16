@@ -1,6 +1,6 @@
 # problem definition
 "A local floral vendor hand-strung traditional garlands for daily temple offerings and events. Due to a surge in seasonal demand and the need for consistent threading quality, the owner now seeks to transition from manual labor to an automated garland-making machine."
-** Question and answers
+**1.1 Question and answers
  table 1 question and answer
 | What is the warranty period?                                     | 1 year                                      | Constraint |
 | Which flower will be mainly use?                                 | small size artificial flower                | Constraint |
@@ -21,3 +21,5 @@
 | Do you want single line or multiple line garland making machine? | Single line                                 | Objective  |
 | Do you want manual semi automatic or fully automatic?            | Semi automatic                              | Objective  |
 | Do you speed control for the machine?                            | No                                          | Function   |
+
+* 1.2 Identifying Client's Objectives
