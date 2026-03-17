@@ -1,5 +1,5 @@
 * NEED STATEMENT
-"A local floral vendor hand-strung traditional garlands for daily temple offerings and events. Due to a surge in seasonal demand and the need for consistent threading quality, the owner now seeks to transition from manual labor to an automated garland-making machine."
+"GARLAND MAKING MACHINE"
 
 ** 1.1 Question and answers
  table 1: question and answer
