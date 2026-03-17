@@ -20,7 +20,7 @@
 | How are flower fed to the machine?                               | manually                                    | Function   |
 | What type of frame material is used?                             | Plastic                                     | objective  |
 | does the machine run on battery?                                 | it can run on both battery and with adapter | Function   |
-| Do you want single line or multiple line garland making machine? | Single line                                 | Objective  |
+| Do you want single line or multiple line garland making machine? | Single line                                 | Constraint |
 | Do you want manual semi automatic or fully automatic?            | Semi automatic                              | Objective  |
 | Do you speed control for the machine?                            | No                                          | Function   |
 
