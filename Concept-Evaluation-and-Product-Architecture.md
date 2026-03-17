@@ -1,14 +1,14 @@
 # PUGH CHART
-| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
-|:-----------------:|:-------:|:--------:|:--------:|:--------:|:--------:|
-|       safety      |       8 | datum    | -        |        0 | +        |
-|    ease of use    |       5 | datum    | +        | +        | -        |
-|    portability    |       6 | datum    | +        | +        | -        |
-|  use of standard  |       4 | datum    |        0 | -        | +        |
-|        cost       |       5 | datum    | -        | +        | +        |
-| Score(+)          |         |          |       11 |       16 |       17 |
-| Score (-)         |         |          |       13 |        4 |       11 |
-| Total             |         |        0 |       -2 |       12 |        6 |
+| Design Objectives | Weights | Design 2 | Design 1 | Design 3 | Design 4 | Design 5 |
+|:-----------------:|:-------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+|       safety      |       9 | datum    | +        |        - | -        | 0        |
+|    ease of use    |       8 | datum    | ++       | +        | -        | +        |
+|    portability    |       9 | datum    | +        | +        | +        | +        |
+|  use of standard  |       8 | datum    |        0 | +        | +        | -        |
+|        cost       |       6 | datum    | -        | 0        | 0        | -        |
+| Score(+)          |         |          |       34 |       25 |       17 |       17 |
+| Score (-)         |         |          |       6  |        9 |       17 |       14 |
+| Total             |         |        0 |       28 |       16 |        0 |        3 |
 # 5.1 JUSTIFICATIONS FOR SCORE GIVEN
 # 5.2 SELECTED DESIGN
 
