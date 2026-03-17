@@ -11,7 +11,6 @@
 | Total             |         |        0 |       -2 |       12 |        6 |
 # 5.1 JUSTIFICATIONS FOR SCORE GIVEN
 # 5.2 SELECTED DESIGN
-<img width="1280" height="1002" alt="image" src="https://github.com/user-attachments/assets/cb6bce42-749b-4371-a370-6e088f3c5ed7" />
 
 # 5.3 PRODUCT ARCHITECTURE
 # FUNCTION CLUSTERING
